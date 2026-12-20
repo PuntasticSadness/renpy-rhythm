@@ -10,7 +10,8 @@ init python:
     Song('Positivity', 'audio/Positivity.mp3', 'audio/Positivity.beatmap.txt'),
     Song('Pearlescent', 'audio/Pearlescent.mp3', 'audio/Pearlescent.beatmap.txt'),
     Song('Pearlescent - trimmed', 'audio/Pearlescent - trimmed.mp3', 'audio/Pearlescent - trimmed.beatmap.txt'), # 22 sec, easy to test 
-    Song('Thoughts', 'audio/Thoughts.mp3', 'audio/Thoughts.beatmap.txt')
+    Song('Thoughts', 'audio/Thoughts.mp3', 'audio/Thoughts.beatmap.txt'),
+    Song('ChooseMe', 'audio/ChooseME.mp3', 'audio/ChooseME.beatmap.txt'),
     ]
 
     # # init
