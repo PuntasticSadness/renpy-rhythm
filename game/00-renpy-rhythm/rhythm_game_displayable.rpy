@@ -32,6 +32,7 @@ label rhythm_game_entry_label:
 
         # disable Esc key menu to prevent the player from saving the game
         $ _game_menu_screen = None
+        
 
         $ renpy.notify('Use the arrow keys on your keyboard to hit the notes as they reach the end of the tracks. Good luck!')
         # call screen rhythm_game(rhythm_game_displayable)
@@ -60,7 +61,11 @@ label rhythm_game_entry_label:
 
         # show high score only, not playable
         $ selected_song = renpy.call_screen(_screen_name='select_song_screen', songs=rhythm_game_songs)
+
         # $ selected_song = _return
+
+    hide lauren
+    hide vince
 
     return
 
@@ -118,7 +123,10 @@ screen rhythm_game(rhythm_game_displayable):
         ],
         false=NullAction()
     )
-    add Solid('#000')
+   
+    add Solid('#000000')
+    
+
     add rhythm_game_displayable
 
     vbox:
@@ -296,6 +304,8 @@ init python:
             self.random_track_indices = [
             renpy.random.randint(0, self.num_track_bars - 1) for _ in range(len(self.onset_times))
             ]
+
+            
 
             # map track_idx to a list of active note timestamps
             self.active_notes_per_track = {

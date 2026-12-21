@@ -42,7 +42,7 @@ def convert_audacity_to_beatmap(input_file, output_file):
     if len(timestamps) > 1:
         intervals = [timestamps[i+1] - timestamps[i] for i in range(len(timestamps)-1)]
         avg_interval = sum(intervals) / len(intervals)
-        bpm = 60.0 / avg_interval if avg_interval > 0 else 0
+        bpm = 120.0 / avg_interval if avg_interval > 0 else 0
         print(f'  Average interval: {avg_interval:.3f}s')
         print(f'  Approximate BPM: {bpm:.1f}')
         print(f'  First beat: {timestamps[0]:.3f}s')
